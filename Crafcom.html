@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>CRAFCOM</title>
+<meta name="claude:search" content="CRAFCOM brand website that plays as a scroll-driven film. One centred object and one line at a time, on flat orange, off-white and navy. The CRAFCOM asterisk is the doorway from each chapter to the next, and 3D sculptures turn from one meaning to another as you scroll. Similar to an interactive launch film or design studio site.">
+<meta name="description" content="CRAFCOM. A space for curious minds, creative thinkers and people who believe there is always another way to see things.">
+<meta name="theme-color" content="#FFB035">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CRAFCOM">
+<meta property="og:title" content="CRAFCOM">
+<meta property="og:description" content="The world doesn’t need more answers. It needs better questions.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"CRAFCOM","slogan":"Think. Reimagine. Design.","description":"A space for curious minds, creative thinkers and people who believe there is always another way to see things."}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&display=swap">
+<style>
+/* CRAFCOM. One stage, one object, one line at a time. Scrolling plays it.
+   The asterisk is the doorway: every chapter opens through it.
+   Type   Kumbh Sans, light. One word in a headline is bold.
+   Colour orange, paper, navy. The asterisk is orange, or white when it stands on orange. */
+:root{
+  --navy:#000333;--orange:#FFB035;--paper:#F7F5F0;--blue:#1528A0;
+  --font:"Kumbh Sans",Futura,"Century Gothic",Arial,sans-serif;
+  --ease:cubic-bezier(.3,0,.15,1);--g:clamp(22px,3.4vw,60px);
+  --t1:clamp(1.95rem,min(8.4vw,6.4vh),3.4rem);--t2:clamp(1.8rem,min(7.6vw,5.4vh),2.8rem);--t3:clamp(1.2rem,5.2vw,1.6rem);--t4:1.0625rem;
+  --text:61%;
+}
+@media(min-width:860px){:root{--t1:clamp(2.6rem,min(4.9vw,8.4vh),6rem);--t2:clamp(2.2rem,min(3.7vw,6.4vh),4.4rem);--t3:clamp(1.35rem,min(2vw,3.4vh),2.3rem);--t4:clamp(1.0625rem,1.15vw,1.25rem)}}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:var(--orange)}
+body{margin:0;background:var(--orange);color:var(--navy);font:400 var(--t4)/1.6 var(--font);overflow-x:clip;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;transition:background .3s,color .3s}
+body[data-tone="paper"]{background:var(--paper)}
+body[data-tone="navy"]{background:var(--navy);color:var(--paper)}
+body.lock{overflow:hidden}
+h1,h2,h3,p,ul{margin:0;font-weight:inherit;font-size:inherit}
+ul{padding:0;list-style:none}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid currentColor;outline-offset:5px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:fixed;left:var(--g);top:-6rem;z-index:50;background:var(--navy);color:var(--paper);padding:.8rem 1.1rem}
+.skip:focus{top:1rem}
+
+/* type */
+.h1,.h2{display:block;font-weight:300;letter-spacing:-.045em;line-height:1.08;text-wrap:balance}
+.h1{font-size:var(--t1)}.h2{font-size:var(--t2)}
+.h1 b,.h2 b{font-weight:700}
+.h1>span{display:block}
+.lead{font-size:var(--t3);line-height:1.42;letter-spacing:-.018em;text-wrap:balance}
+.state{margin-top:.5rem;font-weight:500}
+
+/* controls */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:.6rem 1.6rem;border:1px solid currentColor;background:none;color:inherit;font:500 1.0625rem/1.2 var(--font);cursor:pointer;transition:background .3s,color .3s,border-color .3s}
+.btn:hover{background:var(--navy);border-color:var(--navy);color:var(--paper)}
+[data-tone="navy"] .btn:hover{background:var(--paper);border-color:var(--paper);color:var(--navy)}
+
+/* official logo, small */
+.logo{display:block;width:auto;height:1em;overflow:visible}
+.wm{display:block;font-size:15px;padding:16px 0;--lt:var(--blue);--ld:#fff;--la:var(--orange)}
+[data-tone="paper"] .wm{--ld:var(--orange);--la:#fff}
+[data-tone="navy"] .wm{--lt:var(--paper);--ld:var(--orange);--la:#fff}
+@media(min-width:860px){.wm{font-size:17px}}
+
+/* header */
+.nav{position:fixed;inset:0 0 auto;z-index:30;padding:env(safe-area-inset-top,0px) max(var(--g),env(safe-area-inset-right,0px)) 0 max(var(--g),env(safe-area-inset-left,0px));transition:color .3s}
+.nav__in{display:flex;align-items:center;justify-content:space-between;min-height:72px}
+.nav nav ul{display:none;gap:clamp(1.6rem,2.8vw,3rem)}
+.nav nav a{display:block;line-height:46px;font-size:1rem;text-decoration:underline transparent;text-underline-offset:.5em;text-decoration-thickness:1px;transition:text-decoration-color .3s}
+.nav nav a:hover,.nav nav a[aria-current]{text-decoration-color:currentColor}
+.nav__btn{min-height:46px;padding:0;border:0;background:none;color:inherit;font:400 1rem/1 var(--font);cursor:pointer}
+@media(min-width:860px){.nav nav ul{display:flex}.nav__btn{display:none}}
+.menu{position:fixed;inset:0;z-index:25;background:var(--orange);color:var(--navy);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2.6rem;text-align:center;opacity:0;visibility:hidden;transition:opacity .4s var(--ease),visibility 0s .4s}
+.menu.is-open{opacity:1;visibility:visible;transition:opacity .4s var(--ease),visibility 0s}
+.menu a{display:block;padding:.28em 0;font-size:var(--t2);font-weight:300;letter-spacing:-.045em;line-height:1.2}
+
+/* where you are */
+.dots{display:none}
+.film .dots{position:fixed;right:max(calc(var(--g)*.5 - 12px),2px);top:50%;z-index:20;display:block;transform:translateY(-50%);transition:color .3s}
+.dots a{display:grid;place-items:center;width:24px;height:26px}
+.dots a::before{content:"";width:5px;height:5px;background:currentColor;transition:transform .4s var(--ease)}
+.dots a[aria-current]::before{transform:scale(2)}
+@media(max-width:859px){.film .dots{display:none}}
+.hint{display:none}
+.film .hint{position:fixed;left:50%;bottom:clamp(20px,4vh,40px);display:block;width:22px;margin-left:-11px;opacity:0;transition:opacity .5s}
+.film .hint.on{opacity:1}
+
+/* the stage */
+#stage{display:none}
+.film #stage{position:fixed;left:0;top:0;width:100%;height:100vh;height:100lvh;display:block;touch-action:pan-y;cursor:grab}
+.film #stage.grabbing{cursor:grabbing}
+.film #stage,.film main{transition:opacity .28s linear}
+.film.cut #stage,.film.cut main{opacity:0}
+.film main{position:relative;z-index:1;pointer-events:none}
+.film .scene{position:fixed;left:0;right:0;top:var(--text);padding-inline:max(var(--g),env(safe-area-inset-left,0px));display:flex;flex-direction:column;align-items:center;text-align:center;opacity:0;filter:blur(6px);transform:translateY(16px);transition:opacity .35s linear,filter .35s linear,transform .35s linear}
+.film .scene.on{opacity:1;filter:none;transform:none;transition:opacity .75s var(--ease) .12s,filter .75s var(--ease) .12s,transform .9s var(--ease) .12s}
+.film .scene.on :is(a,button,p,h1,h2,h3){pointer-events:auto}
+.late{text-wrap:wrap}
+.film .late{opacity:0;transform:translateY(14px);transition:opacity .7s var(--ease),transform .9s var(--ease)}
+.film .late.on{opacity:1;transform:none}
+.scene .lead{max-width:44ch}
+.scene .copy{max-width:58ch;margin-top:1.1rem;text-wrap:balance}
+.scene .btn{margin-top:1.6rem}
+.word .turn__say{font-size:var(--t3);line-height:1.42;letter-spacing:-.018em;text-wrap:balance;max-width:34ch}
+.word .btn{margin-top:1.6rem}
+.social{display:flex;flex-wrap:wrap;justify-content:center;gap:1.4rem clamp(2.6rem,8vw,8rem)}
+.social a{display:block;padding:.4rem 0}
+.social .n{display:flex;align-items:center;justify-content:center;gap:.28em;font-size:var(--t2);font-weight:300;letter-spacing:-.045em;line-height:1.15}
+.social .n svg{width:.5em;height:.5em;transition:transform .4s var(--ease)}
+.social a:hover .n svg{transform:translate(.08em,-.08em)}
+.social .s{display:block;margin-top:.4rem}
+.end__foot{margin-top:1.8rem}
+.end__foot a{display:inline-block;line-height:44px;text-decoration:underline;text-underline-offset:.35em;text-decoration-thickness:1px}
+.mark{--lt:var(--paper);--ld:var(--orange);--la:#fff}
+.mark .logo{height:auto;width:min(250px,56vw)}
+.film .mark{position:fixed;left:50%;transform:translate(-50%,-50%);--ld:transparent;--la:transparent}
+
+@media(max-height:720px){:root{--text:54%}.scene .btn{margin-top:1.1rem}.scene .copy{margin-top:.7rem;line-height:1.5}}
+@media(max-height:720px) and (max-width:859px){:root{--text:47.5%}}
+/* phones held sideways: object left, words right */
+@media(max-height:520px) and (min-width:560px){
+  :root{--t1:1.9rem;--t2:1.6rem;--t3:1.125rem;--t4:1rem}
+  .film .scene{left:50%;top:50%;bottom:auto;padding-left:0;align-items:flex-start;text-align:left;transform:translateY(calc(-50% + 10px))}
+  .film .scene.on{transform:translateY(-50%)}
+  .scene .btn,.word .btn{margin-top:.8rem;min-height:46px}.scene .copy{margin-top:.5rem;line-height:1.45}
+  .nav__in{min-height:56px}.film .hint{display:none}
+  .social{justify-content:flex-start;gap:.6rem 2rem}.social .n{justify-content:flex-start}.end__foot{margin-top:.6rem}
+}
+
+/* reading version: no script, or reduced motion */
+html:not(.film) .ch{padding:clamp(3rem,10vh,7rem) var(--g)}
+html:not(.film) .ch[data-tone="orange"]{background:var(--orange);color:var(--navy)}
+html:not(.film) .ch[data-tone="paper"]{background:var(--paper);color:var(--navy)}
+html:not(.film) .ch[data-tone="navy"]{background:var(--navy);color:var(--paper)}
+html:not(.film) .scene{display:block;max-width:60rem;margin:0 auto;padding:clamp(1.6rem,5vh,3rem) 0;text-align:center}
+html:not(.film) .scene .lead,html:not(.film) .scene .copy,html:not(.film) .turn__say{margin-inline:auto}
+html:not(.film) .pose{display:block;margin:0 auto 2.4rem;width:min(420px,80vw);height:auto}
+html:not(.film) .pose--wide{width:min(900px,100%)}
+html:not(.film) .nav{position:absolute}
+html:not(.film) .mark .logo{margin:0 auto 2rem}
+html:not(.film) #turn{display:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
+.film .mark{opacity:0;transition:opacity .5s}.film .mark.on{opacity:1}
+.film .social.scene{flex-direction:row}
+</style>
+</head>
+<body data-tone="orange">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <!-- Official CRAFCOM logo, paths exactly as supplied. Colours come from --lt letters, --ld disc, --la asterisk. -->
+  <symbol id="logo" viewBox="0 0 1002 141.7">
+    <g style="fill:var(--lt)"><path d="M8.96,34.11c5.98-10.74,14.31-19.12,25-25.12C44.65,3,56.78,0,70.32,0c16.6,0,30.81,4.35,42.63,13.05,11.82,8.7,19.72,20.57,23.71,35.6h-37.45c-2.79-5.8-6.74-10.22-11.85-13.25-5.11-3.03-10.93-4.55-17.43-4.55-10.49,0-18.99,3.63-25.5,10.88-6.51,7.25-9.76,16.94-9.76,29.07s3.25,21.82,9.76,29.07c6.51,7.25,15.01,10.88,25.5,10.88,6.5,0,12.32-1.51,17.43-4.55,5.11-3.03,9.06-7.45,11.85-13.25h37.45c-3.98,15.03-11.89,26.87-23.71,35.5-11.82,8.64-26.03,12.95-42.63,12.95-13.55,0-25.67-3-36.36-9-10.69-6-19.02-14.34-25-25.02C2.99,96.71,0,84.52,0,70.8s2.99-25.94,8.96-36.69Z"/><path d="M225.01,141.7l-29.62-53.38h-8.32v53.38h-34.7V.3h58.23c11.23,0,20.8,1.95,28.71,5.84,7.91,3.9,13.83,9.23,17.75,16.01,3.92,6.78,5.88,14.34,5.88,22.66,0,9.4-2.67,17.8-8.01,25.18-5.35,7.39-13.22,12.62-23.64,15.71l32.87,56h-39.16ZM187.07,63.95h21.51c6.36,0,11.13-1.54,14.3-4.63,3.18-3.09,4.77-7.45,4.77-13.09s-1.59-9.6-4.77-12.69c-3.18-3.09-7.95-4.63-14.3-4.63h-21.51v35.05Z"/><path d="M370.98,116.72h-53.16l-8.52,24.98h-36.32L324.52.3h40.17l51.54,141.4h-36.73l-8.52-24.98ZM362.05,90.13l-17.65-51.77-17.45,51.77h35.1Z"/><path d="M521.54.3v27.6h-58.03v29.81h43.42v26.79h-43.42v57.21h-34.7V.3h92.73Z"/><path d="M540.86,34.11c5.98-10.74,14.31-19.12,25-25.12,10.69-6,22.81-9,36.36-9,16.6,0,30.81,4.35,42.63,13.05,11.82,8.7,19.72,20.57,23.71,35.6h-37.45c-2.79-5.8-6.74-10.22-11.85-13.25-5.11-3.03-10.93-4.55-17.43-4.55-10.49,0-18.99,3.63-25.5,10.88-6.51,7.25-9.76,16.94-9.76,29.07s3.25,21.82,9.76,29.07c6.51,7.25,15.01,10.88,25.5,10.88,6.5,0,12.32-1.51,17.43-4.55,5.11-3.03,9.06-7.45,11.85-13.25h37.45c-3.98,15.03-11.89,26.87-23.71,35.5-11.82,8.64-26.03,12.95-42.63,12.95-13.55,0-25.67-3-36.36-9-10.69-6-19.02-14.34-25-25.02s-8.96-22.87-8.96-36.59,2.99-25.94,8.96-36.69Z"/><path d="M1002,.3v141.4h-34.7V56.9l-31.85,84.8h-28l-32.06-85v85h-34.7V.3h40.99l39.97,97.9L961.22.3h40.78Z"/></g>
+    <path style="fill:var(--ld)" d="M821.56,84.55c-7.7,38.28-45.21,63.12-83.77,55.47-38.56-7.65-63.58-44.88-55.88-83.16,7.7-38.28,45.21-63.12,83.77-55.47,38.56,7.65,63.58,44.88,55.88,83.16Z"/>
+    <path style="fill:var(--la)" d="M744.75,59.21v-23.94h13.8v23.94l21.62-11.97,6.99,11.49-21.62,11.97,21.62,11.97-6.99,11.49-21.62-11.97v23.94h-13.8v-23.94l-21.62,11.97-6.82-11.49,21.45-11.97-21.45-11.97,6.82-11.49,21.62,11.97Z"/>
+  </symbol>
+  <defs><path id="ast" d="M744.75,59.21v-23.94h13.8v23.94l21.62-11.97,6.99,11.49-21.62,11.97,21.62,11.97-6.99,11.49-21.62-11.97v23.94h-13.8v-23.94l-21.62,11.97-6.82-11.49,21.45-11.97-21.45-11.97,6.82-11.49,21.62,11.97Z"/></defs>
+</svg>
+<a class="skip" href="#thinking">Skip to content</a>
+<header class="nav"><div class="nav__in">
+  <a class="wm" href="#top" aria-label="CRAFCOM, back to top"><svg class="logo" viewBox="0 0 1002 141.7" aria-hidden="true" focusable="false"><use href="#logo"/></svg></a>
+  <nav aria-label="Primary"><ul>
+    <li><a href="#thinking">Our thinking</a></li>
+    <li><a href="#dimensions">What we build</a></li>
+    <li><a href="#belief">Our belief</a></li>
+    <li><a href="#connect">Join in</a></li>
+  </ul></nav>
+  <button class="nav__btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</div></header>
+<div class="menu" id="menu" role="dialog" aria-label="Menu">
+  <div><a href="#thinking">Our thinking</a><a href="#dimensions">What we build</a><a href="#belief">Our belief</a><a href="#connect">Join in</a></div>
+  <p>Think. Reimagine. Design.</p>
+</div>
+<canvas id="stage" aria-hidden="true"></canvas>
+<main>
+  <section class="ch" id="top" data-tone="orange" aria-label="CRAFCOM">
+    <h1>
+      <span class="scene h1" data-at="-1 .72">The world doesn’t<br>need more answers.</span>
+      <span class="scene h1" data-at=".78 1.95" data-pose="1.5 420 520" data-alt="A question mark whose point is the CRAFCOM asterisk">It needs better <b>questions.</b></span>
+    </h1>
+    <div class="scene" data-at="2.2 3.25">
+      <p class="lead">A space for curious minds, creative thinkers and people who believe there is always another way to see things.</p>
+      <a class="btn" href="#connect">Join the conversation</a>
+    </div>
+  </section>
+  <section class="ch" id="thinking" data-tone="paper" aria-labelledby="h-think">
+    <h2 class="scene h1" id="h-think" data-at="4.05 5.05">Curiosity changes <b>everything.</b></h2>
+    <div class="scene" data-at="5.2 6.25" data-pose="6.2 420 420" data-alt="An open eye with the CRAFCOM asterisk as its pupil"><p class="lead">Creativity isn’t limited to artists or designers. It is the ability to question what exists, imagine what could be and find possibilities where others see limitations.</p></div>
+    <div class="scene" data-at="6.35 7.35"><p class="lead">At CRAFCOM, we believe creative thinking is a fundamental human capability. One that can transform how we approach problems, understand people, develop ideas and shape the future.</p></div>
+  </section>
+  <section class="ch" id="dimensions" data-tone="orange" aria-labelledby="h-dim">
+    <h2 class="scene h1" id="h-dim" data-at="8.1 9.55"><span>Three dimensions.</span> <span class="late" data-at="8.95 9.75">One creative <b>philosophy.</b></span></h2>
+    <article class="scene" data-at="9.75 10.95" data-pose="10.6 900 420 1" data-alt="Several eyes, each looking at the same point from its own position" aria-labelledby="h-comm">
+      <h3 class="h2" id="h-comm"><b>Community</b></h3>
+      <p class="state">First active initiative</p>
+      <p class="copy">A growing community of curious minds, creative thinkers, innovators and professionals. A place to exchange perspectives, discover ideas, question assumptions and inspire one another.</p>
+      <a class="btn" href="#connect">Join the conversation</a>
+    </article>
+  </section>
+  <section class="ch" id="developing" data-tone="navy" aria-label="Studio and Learning">
+    <div class="scene" data-at="11.75 12.85"><p class="lead">Studio and Learning are developing dimensions of the larger vision.</p></div>
+    <article class="scene" data-at="13 14.2" data-pose="14 460 460" data-alt="A wall that has turned to reveal a doorway" aria-labelledby="h-studio">
+      <h3 class="h2" id="h-studio"><b>Studio</b></h3><p class="state">Developing</p>
+      <p class="copy">A creative practice focused on design strategy, innovation, creative problem-solving and helping organisations see opportunities differently.</p>
+    </article>
+    <article class="scene" data-at="14.5 15.9" data-pose="15.7 460 460" data-alt="A circle that has turned to reveal a flight of steps, with the asterisk at the top" aria-labelledby="h-learn">
+      <h3 class="h2" id="h-learn"><b>Learning</b></h3><p class="state">Developing</p>
+      <p class="copy">Original learning experiences designed to develop creative intelligence, human-centred thinking, innovation and the ability to turn ideas into meaningful outcomes.</p>
+    </article>
+  </section>
+  <section class="ch" id="belief" data-tone="paper" aria-labelledby="h-belief">
+    <h2 class="scene h1" id="h-belief" data-at="16.75 18.8"><span>Don’t just learn to think.</span> <span class="late" data-at="17.7 19">Learn to think <b>differently.</b></span></h2>
+    <div class="scene" data-at="18.85 19.85"><p class="lead">We believe the most interesting possibilities begin with curiosity. With a question nobody has asked. With a perspective nobody has considered. With the courage to challenge what everyone takes for granted.</p></div>
+    <div class="scene word" data-at="20.6 23.2" data-pose="22.9 1000 300 1" data-alt="The word POSSIBLE, ending in the CRAFCOM asterisk">
+      <p class="turn__say">We are here to challenge the obvious and explore the possible.</p>
+      <span class="vh" role="img" aria-label="A sculpture that reads OBVIOUS from the front and POSSIBLE from the side"></span>
+      <button class="btn" type="button" id="turn">See the other side</button>
+    </div>
+    <p class="scene h1" data-at="23.35 24.45"><span>Because the next big idea starts with</span> <span>a <b>different</b> way of thinking.</span></p>
+  </section>
+  <section class="ch" id="connect" data-tone="navy" aria-labelledby="h-connect">
+    <div class="scene" data-at="24.55 25.6">
+      <h2 class="h1" id="h-connect">Stay curious. Stay <b>connected.</b></h2>
+      <p class="copy">Follow CRAFCOM for thought-provoking ideas, creative perspectives, experiments and conversations that challenge the way you see the world.</p>
+    </div>
+    <ul class="scene social" data-at="25.65 26.6">
+      <!-- TO DO before launch: replace both hrefs with CRAFCOM's own profile addresses -->
+      <li><a href="https://www.instagram.com/" target="_blank" rel="noopener"><span class="n">Instagram<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 19L19 5M8 5h11v11"/></svg></span><span class="s">Ideas and perspectives</span></a></li>
+      <li><a href="https://www.youtube.com/" target="_blank" rel="noopener"><span class="n">YouTube<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 19L19 5M8 5h11v11"/></svg></span><span class="s">Experiments and conversations</span></a></li>
+    </ul>
+    <footer class="scene end" data-at="26.65 99">
+      <p class="lead">A place for curious minds and endless possibilities.</p>
+      <div class="end__foot"><p>Think. Reimagine. Design.</p><p><a href="#top">Back to top</a></p><p>© CRAFCOM. All rights reserved.</p></div>
+    </footer>
+    <div class="mark" data-at="26.6 99" aria-hidden="true"><svg class="logo" viewBox="0 0 1002 141.7" aria-hidden="true" focusable="false"><use href="#logo"/></svg></div>
+  </section>
+</main>
+<nav class="dots" aria-label="Chapters"><a href="#top" aria-label="Opening"></a><a href="#thinking" aria-label="Our thinking"></a><a href="#dimensions" aria-label="What we build"></a><a href="#developing" aria-label="Studio and Learning"></a><a href="#belief" aria-label="Our belief"></a><a href="#connect" aria-label="Join in"></a></nav>
+<svg class="hint" viewBox="0 0 22 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 1l10 10L21 1"/></svg>
+<script>
+{
+const $ = (s, c = document) => c.querySelector(s), $$ = (s, c = document) => [...c.querySelectorAll(s)];
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v)), lerp = (a, b, t) => a + (b - a) * t;
+const smooth = t => t * t * (3 - 2 * t), ss = (a, b, p) => smooth(clamp((p - a) / (b - a)));
+const Q = Math.PI / 2, REST = Q - .24, root = document.documentElement, body = document.body;
+const rgb = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16) / 255);
+const NAVY = rgb('#000333'), ORANGE = rgb('#FFB035'), PAPER = rgb('#F7F5F0'), WHITE = [1, 1, 1], BLUE = rgb('#1528A0');
+const mix = (a, b, t) => a.map((v, i) => lerp(v, b[i], t));
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---------- the timeline ----------
+   One unit is STEP screens of scrolling. Everything below is placed on it. */
+const STEP = .72, END = 27.7;
+const ZOOM = [[3.2, 4.05, 'paper'], [7.35, 8.15, 'orange'], [10.95, 11.75, 'navy'], [15.95, 16.75, 'paper'], [19.8, 20.6, 'navy']];
+const CH = { top: 0, thinking: 4.3, dimensions: 8.4, developing: 12.05, belief: 17.05, connect: 24.75 };
+
+/* ---------- the asterisk: three bars from the official logo ----------
+   fold 0 a full stop, fold 1 the logo's shape; apart 1 three separate bars */
+const BARS = [
+  { a: 0, p: [[-6.9, -35.43], [6.9, -35.43], [6.9, 35.43], [-6.9, 35.43]] },
+  { a: 1.0655, p: [[28.52, -23.46], [35.51, -11.97], [-28.52, 23.46], [-35.34, 11.97]] },
+  { a: -1.0655, p: [[-28.52, -23.46], [-35.34, -11.97], [28.52, 23.46], [35.51, 11.97]] }
+].map(b => ({ a: b.a, p: b.p.map(([x, y]) => [(x * Math.cos(b.a) + y * Math.sin(b.a)) / 35.43, (y * Math.cos(b.a) - x * Math.sin(b.a)) / 35.43]) }));
+const bars = (fold, rot, apart) => BARS.map((b, i) => { const t = b.a * fold + rot, c = Math.cos(t), n = Math.sin(t), w = lerp(1.7, 1, Math.max(fold, apart)), l = lerp(.44, 1, Math.max(fold, apart)), o = [0, -1, 1][i] * apart * .78; return b.p.map(([x, y]) => [x * w * c - y * l * n + o, x * w * n + y * l * c]); });
+
+/* ---------- two-view sculptures: shape A from the front, shape B from the side ---------- */
+function rows(draw, W, H, n) {
+  const c = document.createElement('canvas'); c.width = W; c.height = H;
+  const g = c.getContext('2d', { willReadFrequently: true }); g.fillStyle = g.strokeStyle = '#000'; draw(g); const out = [];
+  for (let r = 0; r < n; r++) {
+    const d = g.getImageData(0, Math.floor((r + .5) * H / n), W, 1).data, list = []; let from = -1;
+    for (let x = 0; x <= W; x++) { const on = x < W && d[x * 4 + 3] > 127; if (on && from < 0) from = x; if (!on && from >= 0) { if (x - from > 1) list.push([from - W / 2, x - W / 2]); from = -1; } }
+    out.push(list);
+  }
+  return out;
+}
+const canvas = $('#stage'), gl = canvas.getContext('webgl', { antialias: true, alpha: false, preserveDrawingBuffer: still });
+if (gl) {
+root.classList.toggle('film', !still);
+const program = (v, f, attrs, unis) => {
+  const p = gl.createProgram(); for (const [t, s] of [[gl.VERTEX_SHADER, v], [gl.FRAGMENT_SHADER, f]]) { const h = gl.createShader(t); gl.shaderSource(h, s); gl.compileShader(h); gl.attachShader(p, h); }
+  attrs.forEach((a, i) => gl.bindAttribLocation(p, i, a)); gl.linkProgram(p); return { p, u: Object.fromEntries(unis.map(n => [n, gl.getUniformLocation(p, n)])) };
+};
+// layers open and close like blinds: s is how open the sculpture is, from its top layer down
+const solid = program(`attribute vec3 p;attribute vec3 e;uniform vec4 r;uniform vec4 v;uniform float s;varying float k;
+void main(){float o=clamp(s*1.9-e.y*.9,0.,1.);float y=e.x+p.y*o;float X=p.x*r.x-p.z*r.y,Z=p.x*r.y+p.z*r.x;
+gl_Position=o<=0.?vec4(2.,2.,2.,1.):vec4(X*v.x+v.z,(y*r.z-Z*r.w)*v.y+v.w,-(Z*r.z+y*r.w)*.0004,1.);k=e.z;}`,
+`precision mediump float;varying float k;uniform vec3 a,b,t,l;uniform float line;void main(){gl_FragColor=vec4(line>.5?l:k<.5?a:k<1.5?b:t,1.);}`, ['p', 'e'], ['r', 'v', 's', 'a', 'b', 't', 'l', 'line']);
+const flat = program(`attribute vec2 p;uniform vec4 v;uniform float z;void main(){gl_Position=vec4(p*v.xy+v.zw,z,1.);}`, `precision mediump float;uniform vec3 c;void main(){gl_FragColor=vec4(c,1.);}`, ['p'], ['v', 'z', 'c']);
+gl.enableVertexAttribArray(0); gl.enable(gl.DEPTH_TEST); gl.depthFunc(gl.LEQUAL);
+const disc = gl.createBuffer(), loose = gl.createBuffer(), SEG = 96;
+{ const d = [0, 0]; for (let i = 0; i <= SEG; i++) d.push(Math.cos(i / SEG * 2 * Math.PI), Math.sin(i / SEG * 2 * Math.PI)); gl.bindBuffer(gl.ARRAY_BUFFER, disc); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(d), gl.STATIC_DRAW); }
+
+let W = 1, H = 1, vh = 1, dpr = 1, side = false, wide = true, cx = 0, cy = 0, room = 1;
+
+function sculpture(o) {
+  const A = rows(o.front, o.W, o.H, o.n), B = rows(o.side, o.W, o.H, o.n), step = o.H / o.n, h = step * (o.slab || .82) / 2, V = [], L = [];
+  for (let r = 0; r < o.n; r++) { const c = o.H / 2 - r * step - h, i = r / o.n;
+    for (const [x0, x1] of A[r]) for (const [b0, b1] of B[r]) { const z0 = -b1, z1 = -b0;
+      const q = (f, ...v) => [0, 1, 2, 0, 2, 3].forEach(j => V.push(...v[j], c, i, f));
+      for (const z of [z0, z1]) q(0, [x0, -h, z], [x1, -h, z], [x1, h, z], [x0, h, z]);
+      for (const x of [x0, x1]) q(1, [x, -h, z0], [x, -h, z1], [x, h, z1], [x, h, z0]);
+      q(2, [x0, h, z0], [x1, h, z0], [x1, h, z1], [x0, h, z1]);
+      if (o.line) for (const y of [-h, h]) { const k = [[x0, y, z0], [x1, y, z0], [x1, y, z1], [x0, y, z1]]; for (let j = 0; j < 4; j++) L.push(...k[j], c, i, 0, ...k[(j + 1) % 4], c, i, 0); }
+    } }
+  const me = { o, nV: V.length / 6, nL: L.length / 6, buf: gl.createBuffer(), th: 0, open: 0, grow: 1, user: 0, goal: 0 };
+  gl.bindBuffer(gl.ARRAY_BUFFER, me.buf); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(V.concat(L)), gl.STATIC_DRAW);
+  me.cam = () => {
+    const t = me.th + me.user + (o.flat ? 0 : lean * (o.lean || 1) * me.open), pitch = o.pitch * Math.sin(2 * t), cs = Math.abs(Math.cos(t)), sn = Math.abs(Math.sin(t));
+    const k = o.flat ? Math.min((side ? W * .37 : Math.min(W - 2 * gutter, W * .7, 1500)) / (o.W * Math.max(1, cs + sn)), room / (o.H * Math.cos(pitch) + o.W * (sn + cs) * Math.abs(Math.sin(pitch)) + 20)) : Math.min(room / o.spanH, (side ? W * .4 : W * .86) / o.spanW);
+    return { c: Math.cos(t), s: Math.sin(t), cp: Math.cos(pitch), sp: Math.abs(Math.sin(pitch)), k: k * me.grow, oy: o.oy || 0 };
+  };
+  me.at = (x, y, z) => { const m = me.cam(), X = x * m.c - z * m.s, Z = x * m.s + z * m.c; return { x: cx + X * m.k, y: cy - (y * m.cp - Z * m.sp + m.oy) * m.k, k: m.k, d: Z * m.cp + y * m.sp }; };
+  me.draw = () => {
+    if (me.open <= 0) return; const m = me.cam(), u = solid.u; gl.useProgram(solid.p);
+    gl.bindBuffer(gl.ARRAY_BUFFER, me.buf); gl.enableVertexAttribArray(1); gl.vertexAttribPointer(0, 3, gl.FLOAT, false, 24, 0); gl.vertexAttribPointer(1, 3, gl.FLOAT, false, 24, 12);
+    gl.uniform4f(u.r, m.c, m.s, m.cp, m.sp); gl.uniform4f(u.v, 2 * m.k / W, 2 * m.k / H, 2 * cx / W - 1, 1 - 2 * (cy - m.oy * m.k) / H); gl.uniform1f(u.s, me.open);
+    gl.uniform3fv(u.a, o.a); gl.uniform3fv(u.b, o.b); gl.uniform3fv(u.t, o.t); gl.uniform3fv(u.l, o.line || PAPER); gl.uniform1f(u.line, 0);
+    if (o.line) { gl.enable(gl.POLYGON_OFFSET_FILL); gl.polygonOffset(1, 1); } gl.drawArrays(gl.TRIANGLES, 0, me.nV); gl.disable(gl.POLYGON_OFFSET_FILL);
+    if (o.line) { gl.uniform1f(u.line, 1); gl.drawArrays(gl.LINES, me.nV, me.nL); }
+  };
+  return me;
+}
+const useFlat = (buf, x, y, sx, z, c) => { gl.useProgram(flat.p); gl.disableVertexAttribArray(1); gl.bindBuffer(gl.ARRAY_BUFFER, buf); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0); gl.uniform4f(flat.u.v, 2 * sx / W, -2 * sx / H, 2 * x / W - 1, 1 - 2 * y / H); gl.uniform1f(flat.u.z, z); gl.uniform3fv(flat.u.c, c); };
+const circle = (x, y, r, z, c) => { if (r <= .2) return; useFlat(disc, x, y, r, z, c); gl.drawArrays(gl.TRIANGLE_FAN, 0, SEG + 2); };
+const asterisk = (x, y, r, z, c, fold = 1, rot = 0, apart = 0) => { if (r <= .2) return; const P = []; for (const q of bars(fold, rot, apart)) P.push(...q[0], ...q[1], ...q[2], ...q[0], ...q[2], ...q[3]);
+  gl.bindBuffer(gl.ARRAY_BUFFER, loose); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(P), gl.DYNAMIC_DRAW); useFlat(loose, x, y, r, z, c); gl.drawArrays(gl.TRIANGLES, 0, 18); };
+
+const poly = (g, p) => { g.beginPath(); p.forEach(([x, y]) => g.lineTo(x, y)); g.fill(); };
+const hero = sculpture({ W: 420, H: 400, n: 32, spanW: 440, spanH: 660, oy: 104, pitch: .5, a: PAPER, b: NAVY, t: PAPER,
+  front: g => poly(g, [[134, 0], [286, 0], [254, 400], [166, 400]]),
+  side: g => { g.lineWidth = 92; g.stroke(new Path2D('M72 176C72 92 132 46 208 46C290 46 344 96 344 166C344 240 276 262 240 304C218 330 210 352 210 402')); } });
+const eye = sculpture({ W: 400, H: 400, n: 26, spanW: 440, spanH: 470, pitch: .42, a: NAVY, b: NAVY, t: ORANGE,
+  front: g => g.fillRect(0, 0, 400, 400), side: g => { g.lineWidth = 88; g.beginPath(); g.arc(200, 200, 156, 0, 7); g.stroke(); } });
+const studio = sculpture({ W: 400, H: 400, n: 16, slab: .88, spanW: 560, spanH: 590, oy: 30, pitch: .46, a: NAVY, b: NAVY, t: PAPER, line: PAPER,
+  front: g => g.fillRect(0, 0, 400, 400), side: g => { g.fillRect(0, 0, 400, 400); g.globalCompositeOperation = 'destination-out'; g.beginPath(); g.arc(200, 210, 84, Math.PI, 0); g.lineTo(284, 400); g.lineTo(116, 400); g.fill(); } });
+const learn = sculpture({ W: 400, H: 400, n: 15, slab: .88, spanW: 560, spanH: 590, oy: -34, pitch: .46, a: NAVY, b: NAVY, t: PAPER, line: PAPER,
+  front: g => { g.beginPath(); g.arc(200, 200, 200, 0, 7); g.fill(); }, side: g => { for (let i = 0; i < 5; i++) g.fillRect(i * 80, 320 - i * 80, 81, 80 + i * 80); } });
+const spell = s => g => { g.font = '800 240px "Kumbh Sans", "Arial Black", Arial, sans-serif'; g.textBaseline = 'alphabetic'; const m = g.measureText(s); g.scale(1200 / (m.actualBoundingBoxLeft + m.actualBoundingBoxRight), 236 / (m.actualBoundingBoxAscent + m.actualBoundingBoxDescent)); g.fillText(s, m.actualBoundingBoxLeft, m.actualBoundingBoxAscent); };
+let word = null;
+const makeWord = () => { word = sculpture({ W: 1200, H: 236, n: 22, slab: .86, flat: true, pitch: .28, a: PAPER, b: PAPER, t: BLUE, front: spell('OBVIOUS'), side: spell('POSSIBLE') }); };
+
+/* ---------- Community: a few eyes, one question ---------- */
+const eyes = [[-.39, -.2, .42], [-.25, .3, .52], [-.17, -.33, .26], [.175, .36, .32], [.25, -.2, .56], [.4, .2, .4]], eyesTall = [[-.36, -.62, .44], [.34, -.66, .56], [-.38, .52, .52], [.37, .5, .4]];
+const look = { x: 0, y: 0, tx: 0, ty: 0 };
+function drawEye(x, y, R, z, open = 1, gaze = 1) {
+  if (R < 1) return; const dx = look.x - x, dy = look.y - y, d = Math.hypot(dx, dy) || 1, hole = R * .68 * open, pu = hole * .56, off = (hole - pu) * Math.min(1, d / (R * 2)) * gaze;
+  circle(x, y, R, z, NAVY); circle(x, y, hole, z - .001, PAPER); circle(x + dx / d * off, y + dy / d * off, pu, z - .002, ORANGE); asterisk(x + dx / d * off, y + dy / d * off, pu * .55, z - .003, WHITE);
+}
+
+/* ---------- where the asterisk is ----------
+   A list of resting places. Between two of them it glides. */
+let mark = { x: 0, y: 0, r: 1 }, gutter = 24, lean = 0, wordSide = null;
+const openness = t => smooth(clamp(Math.sin(clamp(t, 0, Q)) / Math.sin(REST)));
+const stair = c => { const p = clamp(c) * 4, i = Math.min(3, Math.floor(p)), f = p - i; return [0, -72 + 80 * (i + smooth(clamp(f * 1.5))) + Math.sin(f * Math.PI) * 14, 160 - 80 * (i + smooth(f))]; };
+const home = (c, m = 1) => () => ({ x: cx, y: cy, r: room * .19 * m, c, fold: 1, d: 0, apart: 0, disc: 0 });
+const on = (o, x, y, z, r, lift, c, more) => P => { const at = typeof x === 'function' ? x(P) : [x, y, z], q = o().at(...at); return { x: q.x, y: q.y, r: r * q.k, c, fold: 1, d: q.d + lift, apart: 0, disc: 0, ...(more ? more(P) : {}) }; };
+const eyeR = () => room * (side ? .3 : wide ? .43 : .3);
+const PLACES = [
+  [0, 1.95, on(() => hero, 0, -322, 0, 66, 0, WHITE, () => ({ fold: openness(hero.th) }))],
+  [2.45, 4.2, home(WHITE)],
+  [4.35, 7.35, P => { const q = eye.at(0, 0, 0); return { x: q.x, y: q.y, r: 34 * q.k / eye.grow, c: WHITE, fold: 1, d: 0, apart: 0, disc: 1 }; }],
+  [8.15, 9.5, P => ({ ...home(WHITE)(), apart: ss(8.2, 8.6, P) - ss(9, 9.45, P), fold: 1 - ss(8.2, 8.6, P) + ss(9, 9.45, P) })],
+  [9.75, 10.95, P => { const R = eyeR(), hole = R * .68, pu = hole * .56, dx = look.x - cx, dy = look.y - cy, d = Math.hypot(dx, dy) || 1, off = (hole - pu) * Math.min(1, d / (R * 2)) * ss(9.7, 9.95, P) * (1 - ss(10.75, 10.95, P)); return { x: cx + dx / d * off, y: cy + dy / d * off, r: pu * .55, c: WHITE, fold: 1, d: 0, apart: 0, disc: 0 }; }],
+  [11.75, 12.75, home(ORANGE)],
+  [13.35, 14.1, on(() => studio, 262, -138, 0, 60, 0, ORANGE)],
+  [14.75, 15.75, on(() => learn, P => stair(ss(15.1, 15.75, P)), 0, 0, 37, 90, ORANGE)],
+  [16.05, 16.75, home(ORANGE)],
+  [16.76, 20.6, P => ({ ...home(ORANGE)(), fold: ss(17.75, 18.25, P) })],
+  [20.61, 23.2, P => { const w = word || eye, m = w.cam(), hw = (word ? 600 : 200) * m.k * Math.max(1, Math.abs(m.c) + Math.abs(m.s)) , r = Math.min(room * .075, gutter * 1.3, 34); return { x: Math.min(cx + hw + r * 1.5, W - r * 1.1), y: cy + 118 * m.k * m.cp - r * .4, r, c: ORANGE, fold: smooth(clamp(Math.sin(clamp(w.th, 0, Q)))), d: 0, apart: 0, disc: 0 }; }],
+  [23.7, 26.35, home(ORANGE)],
+  [26.9, 99, () => ({ ...mark, c: WHITE, fold: 1, d: 0, apart: 0, disc: 1 })]
+];
+function place(P) {
+  let i = 0; while (i < PLACES.length - 1 && P >= PLACES[i + 1][0]) i++;
+  const a = PLACES[i][2](P); if (P <= PLACES[i][1] || i === PLACES.length - 1) return a;
+  const n = PLACES[i + 1], b = n[2](P), t = ss(PLACES[i][1], n[0], P), o = { c: mix(a.c, b.c, t) };
+  for (const k of ['x', 'y', 'r', 'fold', 'd', 'apart', 'disc']) o[k] = lerp(a[k], b[k], t); o.turn = Math.sin(t * Math.PI / 2) * Math.PI / 3; return o;
+}
+
+/* ---------- one frame of the film ---------- */
+function pose(P) {   // everything that depends only on where you are in the story
+  hero.o.lean = ss(0, .6, P) * .85 + .15; hero.th = lerp(0, REST, ss(.35, 1.15, P)); hero.open = intro * (1 - ss(1.95, 2.35, P));
+  eye.open = ss(3.95, 4.4, P); eye.th = Q * ss(5.05, 5.9, P); eye.grow = 1 + 14 * Math.pow(clamp((P - 7.35) / .8), 2.2); if (P > 8.15) eye.open = 0;
+  studio.open = ss(12.75, 13.2, P) - ss(14.1, 14.45, P); studio.th = lerp(.12, REST, ss(13.1, 13.8, P));
+  learn.open = ss(14.35, 14.8, P) - ss(15.75, 16.05, P); learn.th = lerp(.12, REST, ss(14.7, 15.25, P));
+  if (word) { word.open = ss(20.5, 20.95, P) - ss(23.2, 23.6, P); word.goal = Q * ss(21.55, 22.4, P); if (still) word.th = Q; }
+}
+let intro = still ? 1 : 0;
+function draw(P) {
+  let ground = ORANGE, z = null; for (const q of ZOOM) { if (P >= q[1]) ground = { paper: PAPER, orange: ORANGE, navy: NAVY }[q[2]]; else if (P > q[0]) { z = q; break; } }
+  gl.viewport(0, 0, canvas.width, canvas.height); gl.clearColor(...ground, 1); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+  [hero, eye, studio, learn, word].forEach(m => m && m.draw());
+  const far = Math.hypot(Math.max(cx, W - cx), Math.max(cy, H - cy)) + 30, A = place(P); let front = A.d * -.0004 - .001;
+  const zt = z ? (P - z[0]) / (z[1] - z[0]) : 0, k = z ? ZOOM.indexOf(z) : -1;
+  if (P > 9.3 && P < 11.75) {              // the crowd gathers round
+    const R = eyeR(), list = wide || side ? eyes : eyesTall, sx = side ? W * .5 : Math.min(W, 1700), out = 1 - ss(10.75, 11, P);
+    list.forEach(([x, y, s], i) => drawEye(cx + x * (side ? sx * .9 : sx), cy + y * room * (wide || side ? 1 : .62), R * s * ss(9.8 + i * .06, 10.1 + i * .06, P) * out, .3));
+    const g = ss(9.55, 9.95, P), shut = 1 - ss(10.85, 11.15, P);
+    if (k !== 2) drawEye(cx, cy, R * g, .1, shut); else { circle(cx, cy, lerp(R, far, Math.pow(clamp(zt * 1.1), 2.4)), -.4, NAVY); circle(cx, cy, R * .68 * shut, -.41, PAPER); }
+    front = k === 2 ? -.5 : -.2;
+  }
+  let r = A.r, c = A.c, rot = A.turn || 0, d = A.disc;
+  if (k === 0 || k === 3 || k === 4) { const full = far * 35.43 / 10.6, e = Math.pow(zt, 1.35); r = r * Math.pow(full / r, e); rot += e * Math.PI / 3; c = mix(c, { paper: PAPER, navy: NAVY }[z[2]], ss(.12, .5, zt)); front = -.9; }
+  if (P >= ZOOM[0][1] && P < 4.36) r = 0;                                      // it waits inside the closed square
+  if (P >= 4.35 && P < 7.35) { d = 1; }
+  if (P >= 16.75 && P < 17.1) r *= ss(16.8, 17.1, P); if (P >= 20.6 && P < 21) r *= ss(20.7, 21, P);
+  if (P > 8.15 && P < 9) d = 0;
+  if (d > 0 && r > 0) circle(A.x, A.y, k === 1 ? lerp(r * 2, far, Math.pow(zt, 2.2)) : r * 2 * d * (P > 26 ? 1.02 : 1), k === 1 ? -.6 : front, ORANGE);
+  if (k === 1) front = -.6;
+  asterisk(A.x, A.y, P < .01 && !still ? r * Math.max(.001, intro) : r, front - .002, c, A.fold, rot, A.apart);
+}
+
+/* ---------- size ---------- */
+const probe = body.appendChild(Object.assign(document.createElement('i'), { ariaHidden: 'true' })); probe.style.cssText = 'position:fixed;top:0;height:100svh;visibility:hidden;pointer-events:none';
+const secs = $$('.ch'), scenes = $$('[data-at]').map(el => ({ el, a: +el.dataset.at.split(' ')[0], b: +el.dataset.at.split(' ')[1] })), logoEnd = $('.mark');
+function size() {
+  vh = probe.offsetHeight || innerHeight; W = root.clientWidth; H = still ? vh : canvas.clientHeight || innerHeight; dpr = Math.min(devicePixelRatio || 1, 2);
+  side = vh <= 520 && W >= 560; wide = W >= 860; gutter = parseFloat(getComputedStyle($('.nav')).paddingLeft);
+  canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
+  cx = side ? W * .26 : W / 2; const top = vh * parseFloat(getComputedStyle(root).getPropertyValue('--text')) / 100 - vh * .025; room = side ? vh * .74 : vh * .46; cy = side ? vh * .55 : 72 + (top - 72) / 2;
+  if (!side) room = Math.min(room, top - 84);
+  if (still) return;
+  const u = STEP * vh, names = Object.keys(CH); secs.forEach((s, i) => { s.style.height = ((i + 1 < secs.length ? CH[names[i + 1]] : END) - CH[names[i]]) * u + (i + 1 < secs.length ? 0 : vh) + 'px'; });
+  logoEnd.style.left = cx + 'px'; logoEnd.style.top = cy + 'px';
+  const b = $('.logo', logoEnd).getBoundingClientRect(), w = b.width; mark = { x: cx - w / 2 + w * .7502, y: cy - b.height / 2 + b.height * .4998, r: w * .03536 };
+  look.tx = look.x = cx; look.ty = look.y = cy; kick();
+}
+
+/* ---------- playing it ---------- */
+let P = 0, running = false, prev = 0, lt = 0, current = '', toneNow = '';
+const links = $$('.nav nav a,.dots a'), hint = $('.hint'), names = Object.keys(CH);
+const target = () => clamp(scrollY / (STEP * vh), 0, END);
+function frame(now) {
+  const dt = Math.min(.05, (now - prev) / 1000 || .016); prev = now; let busy = false;
+  const go = (v, to, rate, eps) => { const n = lerp(v, to, 1 - Math.exp(-dt * rate)); if (Math.abs(n - to) < eps) return to; busy = true; return n; };
+  if (intro < 1 && fontsIn) { lt += dt; intro = ss(.15, 1.25, lt); busy = true; }
+  P = go(P, target(), 7, .0008); lean = go(lean, leanTo, 4, .0005); look.x = go(look.x, look.tx, 4.5, .3); look.y = go(look.y, look.ty, 4.5, .3);
+  pose(P);
+  if (word) word.th = go(word.th, wordSide ?? word.goal, wordSide === null ? 12 : 3.2, .0008);
+  if (wordSide !== null && (P < 20.6 || P > 23.6)) wordSide = null;
+  [hero, eye, studio, learn, word].forEach(m => { if (m && m !== held) m.user = go(m.user, 0, 5, .0006); });
+  draw(P);
+  scenes.forEach(s => s.el.classList.toggle('on', P >= s.a && P < s.b)); hint.classList.toggle('on', P < .5 && intro > .9);
+  let tone = 'orange', ch = names[0]; for (const q of ZOOM) if (P > lerp(q[0], q[1], .72)) tone = q[2]; for (const n of names) if (P >= CH[n] - .3) ch = n;
+  if (tone !== toneNow) { toneNow = tone; body.dataset.tone = tone; $('meta[name=theme-color]').content = { orange: '#FFB035', paper: '#F7F5F0', navy: '#000333' }[tone]; }
+  if (ch !== current) { current = ch; const nav = ch === 'developing' ? 'dimensions' : ch; links.forEach(a => { const h = a.hash.slice(1); (a.closest('.dots') ? h === ch : h === nav) ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'); }); }
+  if (busy || held) requestAnimationFrame(frame); else running = false;
+}
+function kick() { if (!running && !still) { running = true; prev = performance.now(); requestAnimationFrame(frame); } }
+
+// chapters are cuts, not a fast-forward through everything in between
+function cut(to) { root.classList.add('cut'); setTimeout(() => { scrollTo({ top: Math.ceil(to * STEP * vh), behavior: 'instant' }); P = target(); wordSide = null; kick(); setTimeout(() => root.classList.remove('cut'), 90); }, 280); }
+let leanTo = 0, held = null, sx = 0, su = 0, fontsIn = false;
+if (!still) {
+  document.addEventListener('click', e => { const a = e.target.closest('a[href^="#"]'); if (!a) return; const id = a.hash.slice(1); if (!(id in CH)) return; e.preventDefault(); history.replaceState(null, '', a.hash); cut(CH[id]); });
+  document.addEventListener('focusin', e => { const s = e.target.closest('[data-at]'); if (!s || !e.target.matches(':focus-visible')) return; const q = scenes.find(x => x.el === s); if (P < q.a || P >= q.b) cut(Math.min(END, q.a + .35)); });
+  addEventListener('scroll', kick, { passive: true });
+  addEventListener('pointermove', e => {
+    if (held) { held.user = clamp(su - (e.clientX - sx) / Math.max(300, W * .3) * Q, -Q * 1.1, Q * 1.1); kick(); return; }
+    if (e.pointerType !== 'mouse') return; leanTo = (e.clientX / W - .5) * -.18; look.tx = e.clientX; look.ty = e.clientY; kick();
+  }, { passive: true });
+  document.addEventListener('mouseleave', () => { leanTo = 0; look.tx = cx; look.ty = cy; kick(); });
+  canvas.addEventListener('pointerdown', e => { const m = [hero, eye, studio, learn, word].find(m => m && m.open > .6); if (!m || e.button) return; held = m; sx = e.clientX; su = m.user; canvas.setPointerCapture(e.pointerId); canvas.classList.add('grabbing'); kick(); });
+  const drop = () => { if (!held) return; if (held === word) { const t = clamp(word.th + word.user, 0, Q); word.th += word.user; word.user = 0; wordSide = t > Q / 2 ? Q : 0; } held = null; canvas.classList.remove('grabbing'); kick(); };
+  canvas.addEventListener('pointerup', drop); canvas.addEventListener('pointercancel', drop);
+  $('#turn').addEventListener('click', () => { wordSide = (wordSide ?? word.goal) > Q / 2 ? 0 : Q; kick(); });
+  let rw = innerWidth, rh = innerHeight; addEventListener('resize', () => { if (innerWidth === rw && Math.abs(innerHeight - rh) < 130 && !matchMedia('(hover:hover)').matches) return; const at = P; rw = innerWidth; rh = innerHeight; size(); scrollTo({ top: at * STEP * vh, behavior: 'instant' }); P = target(); });
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+}
+
+/* ---------- menu ---------- */
+const btn = $('.nav__btn'), menu = $('#menu'); let open = false;
+function setMenu(v) { open = v; menu.classList.toggle('is-open', v); btn.setAttribute('aria-expanded', v); btn.textContent = v ? 'Close' : 'Menu'; body.classList.toggle('lock', v); $('main').inert = v; }
+btn.addEventListener('click', () => setMenu(!open)); $$('a', menu).forEach(a => a.addEventListener('click', () => setMenu(false)));
+addEventListener('keydown', e => { if (e.key === 'Escape' && open) { setMenu(false); btn.focus(); } });
+matchMedia('(min-width: 860px)').addEventListener('change', e => { if (e.matches && open) setMenu(false); });
+
+size();
+Promise.race([document.fonts.load('800 100px "Kumbh Sans"', 'OBVIOUSPOSSIBLE').then(() => document.fonts.ready), new Promise(r => setTimeout(r, 2500))]).then(() => {
+  makeWord(); fontsIn = true;
+  if (still) {   // reading version: the same sculptures, at rest
+    $$('[data-pose]').forEach(el => { const [p, w, h, wd] = el.dataset.pose.split(' ').map(Number); W = w; H = vh = h; dpr = 2; canvas.width = w * 2; canvas.height = h * 2; cx = w / 2; cy = h / 2; room = h * .94; side = false; wide = true; look.x = cx; look.y = cy; gutter = 60; pose(p); if (word) word.th = Q; draw(p);
+      const i = new Image(); i.className = 'pose' + (wd ? ' pose--wide' : ''); i.alt = el.dataset.alt || ''; i.width = w; i.height = h; i.src = canvas.toDataURL(); el.prepend(i); });
+    return;
+  }
+  size(); const id = location.hash.slice(1); if (id in CH && id !== 'top') { scrollTo({ top: Math.ceil(CH[id] * STEP * vh), behavior: 'instant' }); P = target(); intro = 1; } else { scrollTo(0, 0); P = 0; } kick();
+});
+} }
+</script>
+</body>
+</html>
